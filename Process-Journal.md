@@ -3,9 +3,15 @@ Today I focused on making the basic movement for the player, so that they would 
 
 The next task is implementing sprinting, crouching, and jumping actions for the player.
 
-# February 1st, 2022 Pt. 2:
+# February 1st, 2022 Pt. 2
 I have now implemented the sprinting mechanic. Using the same tutorial playlist, I was able to very easily implement sprinting mechanics by adding a "playerCanSprint" boolean and by using a property (PlayerIsSprint) to access it when necessary. The code I needed to determine when the player was sprinting was minimal, as it only required a simple check of the property. I was able to do it all in one line in the HandleMovementInput() function, by using a conditional operator, which I had not used before now.
 
 ### Sprint Code:
 ![Sprint Code pt. 1](https://github.com/Sebp23/FPS-Ledge-Climb/blob/main/images/SprintCode1.png)
 ![Sprint Code pt. 2](https://github.com/Sebp23/FPS-Ledge-Climb/blob/main/images/SprintCode2.png)
+
+# February 1st, 2022 Pt. 3
+The controller now has the ability to allow the player to jump. This was a very quick implementation, as it only required a check to see whether the player was allowed to jump, using a property that checks a boolean (similar to the sprinting), and then if the player is allowed, it will equal the y form of the movement to the jump force, and apply the movement by the end of the frame.
+
+### Jump Code:
+![Jump Code](https://github.com/Sebp23/FPS-Ledge-Climb/blob/main/images/JumpCode.png)
