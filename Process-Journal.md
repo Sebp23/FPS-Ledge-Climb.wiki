@@ -15,3 +15,8 @@ The controller now has the ability to allow the player to jump. This was a very 
 
 ### Jump Code:
 ![Jump Code](https://github.com/Sebp23/FPS-Ledge-Climb/blob/main/images/JumpCode.png)
+
+# February 1st, 2022 Pt. 4
+The crouching was certainly one of the harder mechanics to implement, as it involved a few more checks to make sure the player was able to do it, and also a few checks to make sure that the player couldn't crouch while they were in the middle of their crouch "animation". In order to make sure that the player is unable to stand while they are under something, I used a raycast from the position of the player camera and had it point directly up to see if there was anything above the player. I also used a coroutine for the actual action of crouching, since there is a while loop that makes sure the amount of time it takes to crouch is what I want it to be.
+
+Now that the basic FPS controller is finished, it is time to move on to the ladder climbing mechanics.
